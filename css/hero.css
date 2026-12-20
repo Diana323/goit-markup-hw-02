@@ -1,0 +1,14 @@
+.button {
+ /*   border: none;
+  border-radius: 4px;
+  padding: 12px 24px; */
+  font-size: 16px;
+  font-weight: bold;
+ background-color: var(--iris);
+ color: var(--white);
+}
+.button:hover,
+.button:focus{
+ cursor: pointer;
+ background-color: var(--ocean); ;
+}
